@@ -14,6 +14,7 @@ end. Later that day, the author closed endogenous preferences: the objective
 is a fixed specification, so a charter that shapes the wills it serves still
 faces an ordinary optimization problem. See
 [the Framework as an operator](framework-as-operator.md#endogenous-preferences).
+On November 22, 2026, the author added formal legitimacy at the end.
 
 ## Corrigibility
 
@@ -162,3 +163,27 @@ every objective in its class and could turn out false:
   class.
 - A comparison with other structures at equal cost.
 - A bound on how the cost of anticipating responses grows with depth.
+
+## Formal legitimacy
+
+*Definition:* The questions that the
+[formal legitimacy](../site/content/terms/formal-legitimacy.mdoc) entry has
+to answer before its claim, that a charter can make the legitimacy of its
+actions indisputable, holds in full.
+
+The entry removes interpretation from a charter's foundation by allowing only
+constituted facts as primitives and only formally defined axioms. The
+following questions stay open. The
+[formal legitimacy record](formal-legitimacy.md#open-questions) describes
+each one:
+
+- Formal definitions of protected values, such as liberty
+- The boundary between facts a charter constitutes and facts it observes
+- The rule-following objection, and the gap between axioms and their
+  implementation
+- Gaps and open texture: cases the system gives no verdict on
+- Oracle design, which narrows interpreter capture without removing it
+- Self-amendment without a regress or a revision from outside
+- Decidability and the cost of legitimacy checks
+- Where the Framework's rules of inference live
+- Dworkin's objection that law is interpretive all the way down
